@@ -269,7 +269,7 @@ Registering API routes
 Connecting to the database
 Starting the server
 
-###🔌 API Overview
+### 🔌 API Overview
 Authentication
 Google Login
 ```text
@@ -326,7 +326,7 @@ Protected endpoint.
 
 Used to delete a selected drawing from the user's gallery.
 
-###🗄️ Database
+### 🗄️ Database
 
 GestureX uses PostgreSQL hosted on Neon with Prisma ORM.
 
@@ -382,7 +382,7 @@ Delete Operation
 Gallery Updated
 ```
 
-#### 🔑 Environment Variables
+### 🔑 Environment Variables
 
 Create a .env file in the backend root:
 ```text
@@ -567,15 +567,3 @@ This creates a complete workflow from:
 ```text
 authentication → creation → persistence → retrieval → deletion
 ```
-
-### ⭐ Project Highlights
-🔐 Firebase Google Authentication
-🔑 JWT-based protected APIs
-🧠 Gesture-controlled application backend
-🗄️ Prisma + PostgreSQL + Neon
-☁️ Cloudinary image storage
-🎨 Whiteboard image persistence
-👤 User-specific galleries
-🛡️ Protected REST APIs
-🧩 Modular Express architecture
-🚀 Cloud-ready backend
